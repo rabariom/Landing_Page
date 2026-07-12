@@ -1,0 +1,174 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth ;
+}
+body {
+    background-color: #f4f6f9;
+    color: #444;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    padding: 0;
+    margin: 0;
+    user-select: none;
+
+}
+
+header {
+    background-color: #1b4ef5;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.5) inset;
+    
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+nav {
+    background-color: #3874FF;
+    text-align: center;
+    padding: 12px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: rgb(59, 35, 35);
+    cursor: pointer;
+}
+
+section {
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 900px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    background-color: #5996FF;
+}
+
+.about p {
+    color: rgb(14, 8, 8);
+
+}
+
+section:hover {
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.5);
+}
+
+section h2 {
+    color: rgb(49, 22, 22);
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+table th,
+table td {
+    border: 2px solid #0f0e0e;
+    padding: 12px;
+    text-align: left;
+    color: rgb(14, 8, 8);
+
+}
+
+table th {
+    background-color: #f1f1f1;
+    color: #1a1919;
+    font-weight: 600;
+}
+
+table tr:nth-child(even) {
+    background-color: #f4ceff;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    color: rgb(14, 8, 8);
+    margin: 12px 0;
+    font-size: 1.2rem;
+}
+
+form {
+    max-width: 420px;
+    margin: 25px auto;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: rgb(14, 8, 8);
+}
+
+form input,
+textarea,
+button {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 2px solid #3a3535;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #91a6bd;
+    outline: none;
+}
+
+button {
+    background-color: #f4ceff;
+    color: rgb(14, 8, 8);
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+
+form button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+form button:active {
+    background-color: #004085;
+}
